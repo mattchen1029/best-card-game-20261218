@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card game of ash and ember</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="table">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">◆</span> EMBERFALL DUELS</div>
+    <div id="turn-banner">Your turn</div>
+    <div class="top-actions">
+      <button id="btn-rules" type="button">How to play</button>
+      <button id="btn-sound" type="button" aria-label="Toggle sound">Sound: on</button>
+      <button id="btn-new" type="button">New duel</button>
+    </div>
+  </header>
+
+  <section id="opponent-zone" aria-label="Opponent">
+    <div id="opp-hero" class="hero enemy"></div>
+    <div id="opp-hand" class="hand-backs" aria-label="Opponent hand"></div>
+    <div id="opp-side" class="side-info"></div>
+  </section>
+
+  <section id="opp-board" class="board enemy" aria-label="Opponent creatures"></section>
+
+  <div id="midline">
+    <div id="log" aria-live="polite"></div>
+    <div id="hint">Play a card from your hand, or click a ready creature to attack.</div>
+    <button id="btn-end" type="button">End turn ⏎</button>
+  </div>
+
+  <section id="my-board" class="board mine" aria-label="Your creatures"></section>
+
+  <section id="player-zone" aria-label="You">
+    <div id="my-hero" class="hero mine"></div>
+    <div id="my-hand" class="hand" aria-label="Your hand"></div>
+    <div id="my-side" class="side-info"></div>
+  </section>
+</div>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-card"></div>
+</div>
+<div id="floaters"></div>
+<noscript><p style="text-align:center;padding:24px">Emberfall Duels needs JavaScript to deal the cards.</p></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
